@@ -1,0 +1,4 @@
+project_id = "bwgdwqlgzhpenslfrkwv"
+
+[functions.download-pinterest-video]
+verify_jwt = false
